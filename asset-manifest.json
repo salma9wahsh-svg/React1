@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/React1/static/css/main.fb171f7c.css",
+    "main.js": "/React1/static/js/main.13b6af4e.js",
+    "static/js/453.fd7cd801.chunk.js": "/React1/static/js/453.fd7cd801.chunk.js",
+    "static/media/project3.png": "/React1/static/media/project3.ff944820bf001c7d0734.png",
+    "static/media/project1.png": "/React1/static/media/project1.b7ef4ac785da6c6911a5.png",
+    "static/media/project6.png": "/React1/static/media/project6.2c659a295581d72b55a2.png",
+    "static/media/project4.png": "/React1/static/media/project4.fefbfaf094dcaf0b51e7.png",
+    "static/media/project2.png": "/React1/static/media/project2.deeeb82558fb84901775.png",
+    "static/media/project5.png": "/React1/static/media/project5.72fbd2053282388f29bf.png",
+    "static/media/download.jpeg": "/React1/static/media/download.53a5dd1836ca072e5cdb.jpeg",
+    "index.html": "/React1/index.html",
+    "main.fb171f7c.css.map": "/React1/static/css/main.fb171f7c.css.map",
+    "main.13b6af4e.js.map": "/React1/static/js/main.13b6af4e.js.map",
+    "453.fd7cd801.chunk.js.map": "/React1/static/js/453.fd7cd801.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fb171f7c.css",
+    "static/js/main.13b6af4e.js"
+  ]
+}
