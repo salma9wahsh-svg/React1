@@ -16,7 +16,8 @@ import project6 from "./images/project6.png";
             "A modern interior design website showcasing elegant spaces and creative decoration concepts.",
         image: project1,
         technologies: ["HTML", "CSS"],
-        link: "https://salma9wahsh-svg.github.io/pro1fro-end/"
+        link: "https://salma9wahsh-svg.github.io/pro1fro-end/",
+        buttonText:"View Project"
     },
 
     {
@@ -27,7 +28,8 @@ import project6 from "./images/project6.png";
             "A clean and responsive online makeup store designed to showcase beauty products.",
         image: project2,
         technologies: ["HTML", "CSS"],
-        link: "https://salma9wahsh-svg.github.io/makeup-store/"
+        link: "https://salma9wahsh-svg.github.io/makeup-store/",
+        buttonText:"View Project"
     },
 
     {
@@ -38,7 +40,8 @@ import project6 from "./images/project6.png";
             "A responsive automotive parts store with interactive JavaScript features.",
         image: project3,
         technologies: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-        link: "https://salma9wahsh-svg.github.io/project3/"
+        link: "https://salma9wahsh-svg.github.io/project3/",
+        buttonText:"View Project"
     },
 
     {
@@ -49,7 +52,8 @@ import project6 from "./images/project6.png";
             "A modern jewelry store website featuring elegant product displays and an interactive shopping experience.",
         image: project4,
         technologies: ["HTML", "JavaScript", "Tailwind CSS"],
-        link: "https://salma9wahsh-svg.github.io/java-script-project/"
+        link: "https://salma9wahsh-svg.github.io/java-script-project/",
+        buttonText:"View Project"
     },
 
     {
@@ -60,18 +64,20 @@ import project6 from "./images/project6.png";
             "A modern and responsive watch store designed to showcase premium watches with a clean interface.",
         image: project5,
         technologies: ["HTML", "Tailwind CSS"],
-        link: "https://salma9wahsh-svg.github.io/tailwind-pro/"
+        link: "https://salma9wahsh-svg.github.io/tailwind-pro/",
+        buttonText:"View Project"
     },
 
     {
         id: 6,
-        title: "Online Book Library",
+        title: "Dev Portfolio - Personal Site",
         category: "portfolio",
         description:
-            "A simple online library for browsing and exploring a collection of books and novels.",
+           "A fully responsive personal portfolio site built with React and bootstrap, featuring animated sections, a project showcase, skills proficiency rings, and a contact form.",
         image: project6,
-        technologies: ["HTML", "CSS", "JavaScript"],
-        link: "https://salma9wahsh-svg.github.io/java-script-task/"
+        technologies: ["React", "CSS", "Bootstrap"],
+        buttonText:"View Source"
+        
     }
 ];
     function Projects() {
@@ -165,7 +171,7 @@ import project6 from "./images/project6.png";
                         rel="noreferrer"
                         className="btn btn-light rounded-pill"
                     >
-                        View Project
+                        {project.buttonText}
                     </a>
 
                 </div>
